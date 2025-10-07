@@ -1,7 +1,7 @@
 <h2 align="center">Seja bem vindo ao meu perfil!</h2>
 <div align="center">
    
-   ![heitorfl's GitHub stats](https://github-readme-stats.vercel.app/api?username=heitorfl&show_icons=true&theme=react)
+   ![heitorfl's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=heitorfl&layout=compact&hide=shell&theme=react)
    
 </div>
 <h2>👨‍💻Sobre mim</h2>
