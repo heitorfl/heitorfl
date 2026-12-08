@@ -1,8 +1,8 @@
-<h2 align="center">Seja bem vindo ao meu perfil!</h2>
+<h2 align="center">Olá! Bem vindo!</h2>
 <div align="center">
    
-   ![heitorfl's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs/?username=heitorfl&layout=compact&hide=shell&theme=react)
-   
+   [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heitorfl&rank_icon=github&custom_title=My%20level&show_icons=true&include_all_commits=true&theme=one_dark_pro)](https://github-stats-extended.vercel.app/api?username=heitorfl&rank_icon=github&custom_title=My%20level&show_icons=true&include_all_commits=true&theme=one_dark_pro)
+     
 </div>
 <h2>👨‍💻Sobre mim</h2>
 <div>
@@ -11,7 +11,7 @@
 
 <h2>📱Minhas redes:</h2>
 
-<div align="center">
+<div align="center" justify="center">
    
    [![My Skills](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/_heitorfl/)
    [![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/heitor-fernandes-de-lima-25aaa7339/)
@@ -22,6 +22,11 @@
 
 <div align="center">
    
-   [![My Skills](https://skillicons.dev/icons?i=html,css,js,php,nodejs,c,sass,tailwind&perline=4)](https://skillicons.dev)
-   
+   [![My Skills](https://skillicons.dev/icons?i=html,css,js,php,laravel,c,sass,tailwind&perline=4)](https://skillicons.dev)   
 </div>
+<div align="center">
+   
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=heitorfl&layout=donut&langs_count=6&theme=one_dark_pro)](https://github-stats-extended.vercel.app/api/top-langs?username=heitorfl&layout=donut&langs_count=6&theme=one_dark_pro)  
+
+</div>
+
